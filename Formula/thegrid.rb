@@ -1,20 +1,18 @@
 class Thegrid < Formula
   desc "Window management system for macOS"
   homepage "https://github.com/ryanthedev/the-grid"
-  url "https://github.com/ryanthedev/the-grid/releases/download/v0.9.6/thegrid-0.9.6-darwin-universal.tar.gz"
-  sha256 "f3345abf5c3af86ce47e60d7ca1d5bef0ba5276f1aab3217e2dce252eb85a7b9"
+  url "https://github.com/ryanthedev/the-grid/releases/download/v0.10.0/thegrid-0.10.0-darwin-universal.tar.gz"
+  sha256 "bf64d00e9827a82cd383a6df3d6d906754f28a7a2c9c509716ce8142a88e9533"
   license "MIT"
-  version "0.9.6"
+  version "0.10.0"
 
   depends_on :macos => :ventura
 
   def install
     prefix.install "GridServer.app"
-    prefix.install "GridNotify.app"
     bin.install "bin/thegrid"
     bin.install "bin/grid-viewer"
     bin.install_symlink prefix/"GridServer.app/Contents/MacOS/grid-server"
-    bin.install_symlink prefix/"GridNotify.app/Contents/MacOS/grid-notify"
   end
 
   def caveats
