@@ -1,10 +1,10 @@
 class Thegrid < Formula
   desc "Window management system for macOS"
   homepage "https://github.com/ryanthedev/the-grid"
-  url "https://github.com/ryanthedev/the-grid/releases/download/v0.10.0/thegrid-0.10.0-darwin-universal.tar.gz"
-  sha256 "bf64d00e9827a82cd383a6df3d6d906754f28a7a2c9c509716ce8142a88e9533"
+  url "https://github.com/ryanthedev/the-grid/releases/download/v0.10.1/thegrid-0.10.1-darwin-universal.tar.gz"
+  sha256 "32ddac08cb3c30ff172eb1182addeeaf8ad74455bc03dcd3ddcfdbe9c524ebb4"
   license "MIT"
-  version "0.10.0"
+  version "0.10.1"
 
   depends_on :macos => :ventura
 
